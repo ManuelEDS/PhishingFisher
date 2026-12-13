@@ -1,0 +1,11 @@
+{
+  "ngram": [
+    1,
+    2
+  ],
+  "min_df": 5,
+  "max_df": 0.5,
+  "sublinear": true,
+  "max_features": 50000,
+  "stopwords_fuente": false
+}

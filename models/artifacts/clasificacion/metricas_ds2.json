@@ -1,0 +1,15 @@
+{
+  "representacion": "FastText dominio (prom)",
+  "clasificador": "kNN coseno (k=3)",
+  "aumentacion_copias": 0,
+  "n_textos_unicos": 79,
+  "n_plantillas": 15,
+  "f1_cv_repetida_5x10": 0.9923039923039922,
+  "f1_loto_ruido_0": 0.6583934583934584,
+  "f1_loto_ruido_15": 0.660745549060019,
+  "f1_loto_ruido_30": 0.6535681098405113,
+  "f1_loto_ruido_50": 0.6097963614178524,
+  "robustez": 0.6456258696779603,
+  "confianza_mediana_ds2": 0.919738233089447,
+  "confianza_mediana_ds1": 0.8360185623168945
+}

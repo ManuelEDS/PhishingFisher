@@ -1,0 +1,23 @@
+{
+  "preprocesamiento": {
+    "variante": "P1 sin tokens especiales",
+    "quitar_especiales": true
+  },
+  "vectorizacion": {
+    "token_pattern": "\\S+",
+    "lowercase": false,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_df": 0.5,
+    "sublinear_tf": true
+  },
+  "criterio": "F1 macro agregado leave-one-source-out sobre muestra de entrenamiento",
+  "margen_ruido": 0.001407125101729712,
+  "n_muestra": 20000,
+  "random_state": 42,
+  "f1_macro_loso_ref": 0.8333957636779026,
+  "f1_macro_loso_elegida": 0.8790135771630014
+}

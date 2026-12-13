@@ -1,0 +1,6 @@
+representación,algoritmo,grupos,% ruido,estabilidad,DS2_ARI,DS2_NMI,DS2_pureza
+FastText dominio,k-means (k=3),3,0.0,0.94,0.0,0.0,0.367
+FastText dominio,k-means (k=4),4,0.0,0.953,0.019,0.157,0.418
+TF-IDF + SVD,k-means (k=3),3,0.0,0.709,0.114,0.129,0.519
+TF-IDF + SVD,k-means (k=4),4,0.0,0.672,0.138,0.244,0.557
+FastText dominio (PCA 20),HDBSCAN,2,51.762,,0.0,0.0,0.367

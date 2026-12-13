@@ -1,0 +1,6 @@
+representación,k,LOTO ruido 0%,cobertura (sin 'otra'),LOTO ruido 15%,LOTO ruido 30%,LOTO ruido 50%,robustez (media LOTO)
+FastText dominio,3.0,0.0,0.0,0.0,0.0,0.0,0.0
+FastText dominio,4.0,0.144,0.101,0.178,0.21,0.26,0.198
+TF-IDF + SVD,3.0,0.0,0.101,0.0,0.0,0.0,0.0
+TF-IDF + SVD,4.0,0.0,0.127,0.0,0.013,0.018,0.008
+SUPERVISADO (notebook 7): FastText dominio (prom) + kNN coseno (k=3),,0.658,1.0,0.661,0.654,0.61,0.646

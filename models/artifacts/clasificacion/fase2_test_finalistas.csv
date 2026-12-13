@@ -1,0 +1,4 @@
+,accuracy,f1_macro,precision_phishing,recall_phishing,FP,FN
+LinearSVC (C=0.1),0.9901,0.9901,0.9891,0.992,94.0,69.0
+LogReg (C=3),0.991,0.991,0.9902,0.9925,84.0,64.0
+MultinomialNB (a=0.3),0.9891,0.9891,0.9949,0.9841,43.0,136.0

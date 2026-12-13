@@ -1,0 +1,5 @@
+k,referencia,ARI,NMI,homogeneidad,completitud,pureza
+3,estrategia (3 clases),0.456,0.486,0.482,0.491,0.684
+3,plantilla (15),0.23,0.575,0.404,1.0,0.278
+15,estrategia (3 clases),0.243,0.583,1.0,0.412,1.0
+15,plantilla (15),1.0,1.0,1.0,1.0,1.0

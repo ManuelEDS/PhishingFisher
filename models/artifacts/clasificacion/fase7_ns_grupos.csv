@@ -1,0 +1,5 @@
+﻿,% oraciones,estrategia (DS2),términos c-TF-IDF,DS2 authority,DS2 persuasion,DS2 urgency,fuente principal,nombre
+0,32.58422350041085,persuasion,"harmony, viagra, watches, medications, movies, cum, drugstores, prescriptions",0,8,0,Enron (57%),"Spam de productos (fármacos, relojes, adultos)"
+1,28.221035332785537,otra,"nigerian, kin, sum, republic, petroleum, contractor, participants, deposited",0,0,0,Enron (48%),"Fraude de anticipo (herencias, fondos, contratos)"
+2,32.46096959737058,otra,"monkey, respond, urgently, removed, proposal, kindly, assist, confirm",25,21,25,Enron (39%),"Peticiones de acción y avisos (confirmar, responder, ayudar)"
+3,6.733771569433032,otra,"har, tee, vous, para, ord, tore, lity, nteed",0,0,0,CEAS_08 (50%),Texto ofuscado / fragmentado

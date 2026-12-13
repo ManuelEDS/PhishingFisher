@@ -1,0 +1,5 @@
+,n,accuracy,f1_macro,precision_phishing,recall_phishing,FP,FN,roc_auc
+M4 filtro términos fuente · toda la prueba,16496.0,0.98897,0.98895,0.98837,0.99044,100.0,82.0,0.99888
+modelo notebook 5 · toda la prueba,16496.0,0.99012,0.9901,0.98907,0.99196,94.0,69.0,0.99909
+M4 filtro términos fuente · prueba depurada (sin casi-duplicados),11946.0,0.98543,0.98539,0.98269,0.98652,98.0,76.0,0.99831
+modelo notebook 5 · prueba depurada (sin casi-duplicados),11946.0,0.98686,0.98682,0.98376,0.98847,92.0,65.0,0.99865

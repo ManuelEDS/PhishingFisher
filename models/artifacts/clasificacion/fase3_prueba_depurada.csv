@@ -1,0 +1,4 @@
+,n,accuracy,f1_macro,precision_phishing,recall_phishing,FP,FN
+toda la prueba,16496.0,0.99012,0.9901,0.98907,0.99196,94.0,69.0
+con casi-duplicado en train,4451.0,0.99865,0.99854,0.9993,0.99859,2.0,4.0
+SIN casi-duplicado (prueba depurada),11946.0,0.98686,0.98682,0.98376,0.98847,92.0,65.0

@@ -1,0 +1,4 @@
+,accuracy,f1_macro,precision_phishing,recall_phishing
+mayoria,0.5199,0.3421,0.5199,1.0
+aleatorio_estratificado,0.5007,0.4996,0.5196,0.527
+clase_mayoritaria_por_fuente,0.5962,0.5949,0.608,0.6289

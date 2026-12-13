@@ -1,0 +1,36 @@
+# Entornos virtuales y dependencias
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+frontend/node_modules/
+frontend/dist/
+.env
+.DS_Store
+Thumbs.db
+
+# Bases de datos locales
+*.sqlite3
+*.sqlite3-journal
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Datos de entrenamiento, datasets procesados y matrices intermedias
+models/data/
+*.parquet
+*.npy
+*.npz
+*.xlsx
+models/artifacts/clasificacion/fase7_ns_oraciones_prueba.csv
+models/artifacts/clasificacion/anotacion_ds1_*
+
+# Embeddings pesados (>100 MB / redundantes respecto a etapa2_no_supervisada_web.pkl)
+models/artifacts/clasificacion/fasttext_dominio_ds1.kv
+models/artifacts/fasttext_ds2.model
+models/artifacts/word2vec_ds2.model
+models/artifacts/tfidf_vectorizer.joblib
+models/artifacts/clasificacion/mejor_modelo_ds1.joblib
+models/artifacts/clasificacion/etapa2_no_supervisada.joblib

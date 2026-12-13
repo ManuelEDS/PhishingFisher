@@ -1,0 +1,6 @@
+protocolo,F1 macro
+CV aleatoria (train),0.98714
+Prueba aleatoria (modelo nb 5),0.9901
+Prueba depurada (sin casi-duplicados),0.98682
+"LOSO (train completo, modelo nb 5)",0.88094
+"LOSO depurado (muestra, sin duplicados entre fuentes)",0.87938

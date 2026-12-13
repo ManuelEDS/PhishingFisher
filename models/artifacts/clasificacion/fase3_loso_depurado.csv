@@ -1,0 +1,4 @@
+,n,f1_macro,recall_phishing,accuracy
+todos,20002.0,0.88064,0.92972,0.88151
+con duplicado en otra fuente,112.0,0.5,1.0,1.0
+SIN duplicado en otra fuente,19756.0,0.87938,0.92802,0.88004

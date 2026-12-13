@@ -1,0 +1,4 @@
+,f1_macro_loso,recall_phish_loso,acc_min_fuente,f1_macro_cv,f1_macro_cv_std,recall_phish_cv,seg
+LinearSVC (C=0.1),0.8809,0.91,0.5205,0.9871,0.0006,0.99,309.1753
+LogReg (C=3),0.8801,0.9098,0.5181,0.9882,0.0007,0.9906,412.8504
+MultinomialNB (a=0.3),0.8668,0.8072,0.3813,0.9868,0.0008,0.9809,302.117

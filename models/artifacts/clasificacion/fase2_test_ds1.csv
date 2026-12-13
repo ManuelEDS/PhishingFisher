@@ -1,0 +1,3 @@
+,accuracy,f1_macro,f1_phishing,precision_phishing,recall_phishing,TN,FP,FN,TP,roc_auc,avg_precision
+umbral por defecto,0.99012,0.9901,0.99051,0.98907,0.99196,7825.0,94.0,69.0,8508.0,0.99909,0.99876
+umbral por costo,0.98503,0.98499,0.98575,0.97546,0.99627,7704.0,215.0,32.0,8545.0,0.99909,0.99876

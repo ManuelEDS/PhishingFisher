@@ -1,0 +1,46 @@
+{
+  "algoritmo": "k-means (vectores FastText de dominio normalizados)",
+  "k": 4,
+  "n_correos_entrenamiento": 8000,
+  "n_oraciones_entrenamiento": 24340,
+  "pct_oraciones_ofuscadas_descartadas": 0.06225920789027585,
+  "silueta": 0.09990609437227249,
+  "davies_bouldin": 3.2442625301930725,
+  "estabilidad_ARI": 0.9531665532715644,
+  "ds2_ARI": 0.018596988566827226,
+  "ds2_NMI": 0.1568028587828745,
+  "f1_loto_ruido_0": 0.14414414414414414,
+  "f1_loto_ruido_15": 0.17839470471049415,
+  "f1_loto_ruido_30": 0.2095812949471486,
+  "f1_loto_ruido_50": 0.26041824137062236,
+  "robustez_loto": 0.19813459629310232,
+  "cobertura_loto": 0.10126582278481013,
+  "mapeo": {
+    "0": "persuasion",
+    "1": "otra",
+    "2": "otra",
+    "3": "otra"
+  },
+  "nombres": {
+    "0": "Spam de productos (fármacos, relojes, adultos)",
+    "1": "Fraude de anticipo (herencias, fondos, contratos)",
+    "2": "Peticiones de acción y avisos (confirmar, responder, ayudar)",
+    "3": "Texto ofuscado / fragmentado"
+  },
+  "umbral_fuera_de_dominio": 0.2114376425743103,
+  "pct_fuera_de_dominio": {
+    "phishing legible (prueba)": 5.43,
+    "phishing ofuscado (9.1)": 12.0,
+    "correos legítimos (prueba)": 1.76,
+    "frases DS2": 0.0
+  },
+  "jensen_shannon_train_test": 0.0389058454530167,
+  "silueta_prueba": 0.09969273954629898,
+  "nmi_grupo_fuente": 0.11874124932907679,
+  "reparto_estrategia_correos_prueba": {
+    "otra": 0.5376,
+    "persuasion": 0.433,
+    "fuera_de_dominio": 0.0294
+  },
+  "pct_correos_mixtos": 0.27502295684113864
+}

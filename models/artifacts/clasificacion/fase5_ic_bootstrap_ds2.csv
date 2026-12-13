@@ -1,0 +1,8 @@
+representación,clasificador,F1 LOTO,IC95 inf,IC95 sup
+FastText dominio (prom),kNN coseno (k=3),0.6584,0.4444,0.8308
+Word2Vec dominio (prom),kNN coseno (k=3),0.6142,0.3903,0.8206
+FastText preent. (prom-idf),LinearSVC (C=1),0.618,0.414,0.7865
+FastText dominio (prom-idf),kNN coseno (k=3),0.5726,0.4133,0.7334
+FastText preent. (prom),RandomForest,0.6025,0.3985,0.7844
+"TF-IDF palabras (1,2)",MultinomialNB,0.5438,0.3254,0.7516
+TF-IDF caracteres (2-5),MultinomialNB,0.5167,0.3006,0.6572

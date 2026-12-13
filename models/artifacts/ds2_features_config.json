@@ -1,0 +1,12 @@
+{
+  "representacion_final": "A (preent.) \u00b7 promedio",
+  "preentrenado": "fasttext-wiki-news-subwords-300",
+  "clases": [
+    "authority",
+    "persuasion",
+    "urgency"
+  ],
+  "vector_size": 100,
+  "cv": "RepeatedStratifiedKFold(5x5) sobre 79 textos \u00fanicos",
+  "f1_macro_cv": 1.0
+}

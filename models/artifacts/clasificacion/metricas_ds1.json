@@ -1,0 +1,37 @@
+{
+  "modelo": "LinearSVC (C=0.1)",
+  "f1_macro_loso_train": 0.8809407314899649,
+  "f1_macro_cv_train": 0.9871404741049037,
+  "test_umbral_defecto": {
+    "accuracy": 0.9901188166828322,
+    "f1_macro": 0.9901018483875483,
+    "f1_phishing": 0.9905116712264974,
+    "precision_phishing": 0.9890723087654034,
+    "recall_phishing": 0.9919552291010842,
+    "TN": 7825.0,
+    "FP": 94.0,
+    "FN": 69.0,
+    "TP": 8508.0,
+    "roc_auc": 0.9990914921590902,
+    "avg_precision": 0.9987579007266298
+  },
+  "test_umbral_costo": {
+    "accuracy": 0.9850266731328807,
+    "f1_macro": 0.9849876534913036,
+    "f1_phishing": 0.9857530137855454,
+    "precision_phishing": 0.9754566210045662,
+    "recall_phishing": 0.9962690917570246,
+    "TN": 7704.0,
+    "FP": 215.0,
+    "FN": 32.0,
+    "TP": 8545.0,
+    "roc_auc": 0.9990914921590902,
+    "avg_precision": 0.9987579007266298
+  },
+  "umbral_costo": -0.1742176120908692,
+  "hiperparametros": {
+    "LogReg": "3",
+    "LinearSVC": "0.1",
+    "MultinomialNB": "0.3"
+  }
+}
